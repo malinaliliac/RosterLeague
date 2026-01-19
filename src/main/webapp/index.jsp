@@ -6,15 +6,23 @@
     <title>League Leaderboard</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: "Times New Roman", sans-serif;
             max-width: 900px;
             margin: 50px auto;
             padding: 20px;
         }
-        h1 { color: #555; }
-        h2 { color: #555; margin-top: 30px; }
+        h1 {
+            color: #555;
+            text-align: center;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+            text-align: center;
+        }
         .league-buttons {
             margin-bottom: 30px;
+            text-align: center;
         }
         .league-btn {
             padding: 12px 24px;
@@ -33,24 +41,24 @@
             background-color: #555;
         }
         .league-btn.active {
-            background-color: #555;
+            background-color: #000000;
         }
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 20px;
+            margin: 20px auto;
         }
         th, td {
             border: 1px solid #ddd;
             padding: 12px;
             text-align: left;
+            background-color: white;
         }
         th {
             background-color: #555;
             color: white;
         }
-        tr:nth-child(even) { background-color: #f2f2f2; }
-        tr:hover { background-color: #ddd; }
+
         .rank { font-weight: bold; text-align: center; width: 50px; }
         .points { font-weight: bold; text-align: center; }
         .games { text-align: center; }
@@ -64,7 +72,7 @@
             text-decoration: underline;
         }
         .error { color: red; font-weight: bold; }
-        .info { color: #666; font-style: italic; }
+        .info { color: #555; font-style: italic; }
         .back-link {
             margin-top: 20px;
             display: inline-block;
@@ -79,6 +87,7 @@
             padding-top: 20px;
             border-top: 1px solid #ddd;
         }
+
     </style>
 </head>
 <body>
@@ -109,7 +118,7 @@
         <table>
             <thead>
                 <tr>
-                    <th class="rank">#</th>
+                    <th class="rank">Position</th>
                     <th>Team</th>
                     <th class="games">Games Played</th>
                     <th class="points">Points</th>
